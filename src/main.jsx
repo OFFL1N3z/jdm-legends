@@ -7,7 +7,7 @@ import "./index.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/jdm-legends">
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/car/:id" element={<CarDetails />} />
