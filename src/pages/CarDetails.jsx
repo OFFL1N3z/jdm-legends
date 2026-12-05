@@ -119,7 +119,10 @@ function CarDetails() {
       </nav>
 
       <section className="details-hero">
-        <img src={car.image} alt={car.name} />
+        <img
+  src={`${import.meta.env.BASE_URL}${car.image.replace(/^\//, "")}`}
+  alt={car.name}
+/>
         <div className="details-overlay"></div>
 
         <div className="details-title">
