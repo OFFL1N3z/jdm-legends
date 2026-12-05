@@ -17,7 +17,7 @@ const cars = [
     name: "Toyota Supra MK4",
     year: "1993 — 2002",
     code: "A80",
-    image: `${import.meta.env.BASE_URL}cars/supra.jpg`
+    image: `${import.meta.env.BASE_URL}cars/supra.jpg`,
     description: "Икона скорости, мощности и японского тюнинга.",
     number: "02",
   },
