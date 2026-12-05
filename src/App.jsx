@@ -53,7 +53,7 @@ const cars = [
     name: "Toyota Chaser",
     year: "1996 — 2001",
     code: "JZX100",
-    mage: `${import.meta.env.BASE_URL}cars/chaser-100.jpg`,
+    image: `${import.meta.env.BASE_URL}cars/chaser-100.jpg`,
     description: "Легендарный седан с дерзким спортивным характером.",
     number: "06",
   },
